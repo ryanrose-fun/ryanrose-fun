@@ -9,11 +9,10 @@ Based in **Hampshire, UK** · Available for **remote contracts and London hybrid
 
 ## Featured project · Channel
 
-I built and open-sourced [**Channel**](https://westernrose.uk/), an AI gateway that lets developers choose a different model for each step of a workflow through one API. For example, one model can extract figures from a report, another can draft a summary and a third can check the numbers against the source.
+I built and open-sourced [**Channel**](https://github.com/ryanrose-fun/channel-multi-ai-engine), an AI gateway that lets developers choose a different model for each step of a workflow through one API. For example, one model can extract figures from a report, another can draft a summary and a third can check the numbers against the source.
 
 I focused on provider routing, failover and tracking what each request costs. The gateway runs on Cloudflare Workers with D1 and R2.
 
-[Explore Channel](https://westernrose.uk/) · [View the code](https://github.com/ryanrose-fun/channel-multi-ai-engine) · [API reference](https://github.com/ryanrose-fun/channel-multi-ai-engine/blob/main/cloudflare-public/docs/api-reference.html)
 
 ## Start with the code
 
