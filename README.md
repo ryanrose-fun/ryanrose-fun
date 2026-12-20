@@ -1,7 +1,7 @@
 # Ryan Rose
 ### Freelance Software Engineer · Rust, Python & C++
 
-I build backend systems, native desktop software, API integrations and AI-assisted workflows. My work connects software engineering with the operational problems it needs to solve: reliable data, clear ownership and systems people can maintain.
+I’m a freelance software engineer with 10+ years of experience building backend systems, desktop applications and APIs. I work mainly in Rust, Python and C++, with a focus on how systems handle failures, recover data and track costs.
 
 Based in **Hampshire, UK** · Available for **remote contracts and London hybrid work**.
 
@@ -9,20 +9,20 @@ Based in **Hampshire, UK** · Available for **remote contracts and London hybrid
 
 ## Featured project · Channel
 
-I built and open-sourced [**Channel**](https://github.com/ryanrose-fun/channel-multi-ai-engine), an AI gateway that lets developers choose a different model for each step of a workflow through one API. For example, one model can extract figures from a report, another can draft a summary and a third can check the numbers against the source.
+I built [**Channel**](https://github.com/ryanrose-fun/channel-multi-ai-engine) to route requests to different AI models through one API. A reporting workflow can use one model to extract figures, another to draft the report and a third to check the numbers against the source.
 
-I focused on provider routing, failover and tracking what each request costs. The gateway runs on Cloudflare Workers with D1 and R2.
+Channel handles provider failover and records the cost of each request. It runs on Cloudflare Workers with D1 and R2.
 
 
 ## Start with the code
 
 | Repository | What to inspect |
 | --- | --- |
-| [**Rust GPU Finance**](https://github.com/ryanrose-fun/rust-gpu-finance) | GPU-resident payment reconciliation, durable Kafka ingestion, restart recovery and reproducible million-payment benchmarks. |
+| [**GPU rental tracker**](https://github.com/ryanrose-fun/crypto-gpu-arbitrage-case-study) | I tracked 2,958 bids to see how rental costs and token prices affected returns. [Try the browser demo](https://ryanrose-fun.github.io/crypto-gpu-arbitrage-case-study/) with sample data. |
 | [**C++ worker lifecycle**](https://github.com/ryanrose-fun/cpp-worker-lifecycle) | A focused C++20 demonstration of ownership, backpressure, safe shutdown, concurrent producers and Windows debugging. |
 | [**Work Orders API + React console**](https://github.com/ryanrose-fun/work-orders-api) | A TypeScript interface backed by FastAPI: create orders, change status, validate input and recover safely from concurrent edits. |
 
-Each repository includes setup instructions, design decisions, tests and CI. The C++ and FastAPI repositories are standalone portfolio demonstrations; client source code remains private.
+The C++ and FastAPI projects are standalone demonstrations. The tracker includes the archived bot code and an offline simulator.
 
 ## Commercial experience. Engineering focus.
 
@@ -68,11 +68,10 @@ These links describe portfolio projects. They do not imply that client source co
 
 ## Engineering notes & public example
 
-- [Rust financial ledger](https://github.com/ryanrose-fun/rust-gpu-finance/blob/main/docs/LEDGER.md) — double-entry settlement, exact monetary amounts, atomic commits, idempotency and reversal tests.
+- [How a GPU rental experiment went from +28.57% to -4.74% estimated ROI](https://github.com/ryanrose-fun/crypto-gpu-arbitrage-case-study#where-did-the-gain-go) — separating the rental shortfall from the effect of a falling token price.
 
 - [React interface and concurrency decisions](https://github.com/ryanrose-fun/work-orders-api/blob/main/docs/decisions.md) — why stale edits require a reload, and why uncertain creates are not automatically retried.
 - [Reproducible Windows crash-dump walkthrough](https://github.com/ryanrose-fun/cpp-worker-lifecycle/blob/main/docs/debugging.md) — generate a synthetic access violation, preserve matching symbols, inspect it in WinDbg and test the shutdown fix.
-- [SQLite and backpressure trade-offs](https://github.com/ryanrose-fun/rust-gpu-finance/blob/main/docs/DECISIONS.md) — durable acknowledgements, bounded queues and timeout semantics.
 
 - [Planning an API integration](https://underpin.cloud/guides-api-integration-project)
 - [Designing an AI workflow with human review](https://underpin.cloud/guides-ai-workflow-human-review)
