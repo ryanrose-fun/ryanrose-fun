@@ -6,7 +6,7 @@ I’ve spent 10+ years building backend systems, desktop software and APIs. I’
 
 Based in Hampshire, UK. Available for remote contracts and hybrid work in London.
 
-[Portfolio & résumé](https://underpin.cloud/) · [Engineering case studies](https://underpin.cloud/engineering) · [LinkedIn](https://www.linkedin.com/in/ryan-rose-1516a1243/) · [ryan@underpin.cloud](mailto:ryan@underpin.cloud)
+[Portfolio & résumé](https://underpin.cloud/) · [LinkedIn](https://www.linkedin.com/in/ryan-rose-1516a1243/) · [ryan@underpin.cloud](mailto:ryan@underpin.cloud)
 
 ## Featured AI case studies
 
