@@ -7,12 +7,19 @@ Based in **Hampshire, UK** · Available for **remote contracts and London hybrid
 
 [Portfolio & résumé](https://underpin.cloud/) · [Engineering case studies](https://underpin.cloud/engineering) · [Email me](mailto:ryan@underpin.cloud) · [LinkedIn](https://www.linkedin.com/in/ryan-rose-1516a1243/)
 
-## Featured project · Channel
+## Featured AI case studies
+
+### Channel
 
 I built [**Channel**](https://github.com/ryanrose-fun/channel-multi-ai-engine) to route requests to different AI models through one API. A reporting workflow can use one model to extract figures, another to draft the report and a third to check the numbers against the source.
 
 Channel handles provider failover and records the cost of each request. It runs on Cloudflare Workers with D1 and R2.
 
+### Parley
+
+I built [**Parley**](https://github.com/ryanrose-fun/parley) in Rust to explore how much spending authority to give an AI agent. In one scenario, a second agent retries a purchase while the first still has funds on hold. Parley flags the possible duplicate for human review.
+
+The tests use simulated funds to show what happens when a release and a refund arrive at the same time. Only one can succeed.
 
 ## Start with the code
 
